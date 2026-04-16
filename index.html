@@ -1,36 +1,24 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PaczkaExpress</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Niba</title>
 </head>
 <body>
-    <header>
-        <h1>PaczkaExpress</h1>
-    </header>
-    <main>
-        <section id="customerData">
-            <h2>Customer Data</h2>
-            <form id="parcelForm">
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required>
-                <label for="address">Address:</label>
-                <input type="text" id="address" name="address" required>
-                <label for="city">City:</label>
-                <input type="text" id="city" name="city" required>
-                <label for="postalCode">Postal Code:</label>
-                <input type="text" id="postalCode" name="postalCode" required>
-                <button type="submit">Submit</button>
-            </form>
-            <div id="response"></div>
-        </section>
-    </main>
-    <footer>
-        <p>© 2026 PaczkaExpress</p>
-    </footer>
-    <script src="script.js"></script>
+    <h1>Parcel Form</h1>
+    <form id="parcelForm">
+        <!-- Existing form fields -->
+        <label for="paypalAccount">PayPal Account:</label>
+        <input type="text" id="paypalAccount" name="paypalAccount" placeholder="Enter your PayPal account">
+        <br>
+        <label for="bankAccount">Bank Account:</label>
+        <input type="text" id="bankAccount" name="bankAccount" placeholder="Enter your bank account">
+        <br>
+        <label for="cardNumber">Card Number:</label>
+        <input type="text" id="cardNumber" name="cardNumber" placeholder="Enter your card number">
+        <br>
+        <input type="submit" value="Submit">
+    </form>
 </body>
 </html>
-
